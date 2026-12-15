@@ -2,7 +2,7 @@
 
 Simple http client mock tool.
 
-[![Build Status](https://travis-ci.org/karupanerura/go-mock-http-response.svg?branch=master)](https://travis-ci.org/karupanerura/go-mock-http-response)
+[![Actions Status](https://github.com/karupanerura/go-mock-http-response/actions/workflows/test.yaml/badge.svg)](https://github.com/karupanerura/go-mock-http-response/actions)
 [![codecov](https://codecov.io/gh/karupanerura/go-mock-http-response/branch/master/graph/badge.svg)](https://codecov.io/gh/karupanerura/go-mock-http-response)
 [![GoDoc](https://godoc.org/github.com/karupanerura/go-mock-http-response?status.svg)](http://godoc.org/github.com/karupanerura/go-mock-http-response)
 

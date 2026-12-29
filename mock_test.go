@@ -63,7 +63,7 @@ func TestResponseMock(t *testing.T) {
 		t.Errorf("StatusCode should be 200, but got %d", res.StatusCode)
 	}
 	if res.Proto != "HTTP/1.0" {
-		t.Errorf("Proto should be HTTP/1.0, but got %d", res.Proto)
+		t.Errorf("Proto should be HTTP/1.0, but got %s", res.Proto)
 	}
 	if res.ProtoMajor != 1 {
 		t.Errorf("ProtoMajor should be 1, but got %d", res.ProtoMajor)
